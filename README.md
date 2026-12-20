@@ -4,6 +4,8 @@ ConfigTrace is an open, standalone configuration-change tracing engine for games
 
 It can be used by itself or as a diagnostic evidence source for another program such as CrashScope.
 
+Public Linux CI on 20 December 2026: [run 50684750705](https://github.com/marcelosofficial-ctrl/ConfigTrace/actions/runs/50684750705), 17 tests passed and 0 failed.
+
 ## Download
 
 Current Windows release: **ConfigTrace 1.0.1**
